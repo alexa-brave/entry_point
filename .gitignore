@@ -1,0 +1,8 @@
+uv.lock
+__pycache__/
+*.pyc
+.venv/
+env/
+.vscode/
+.idea/
+*.log
